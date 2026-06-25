@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 319.71 317.72">
+  <!-- Generator: Adobe Illustrator 30.4.0, SVG Export Plug-In . SVG Version: 2.1.4 Build 226)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #f7941d;
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st1, .st2, .st4, .st5, .st6, .st7, .st8 {
+        fill: none;
+      }
+
+      .st0, .st1, .st4, .st6 {
+        stroke-width: 2px;
+      }
+
+      .st0, .st4, .st5, .st6, .st7 {
+        fill-rule: evenodd;
+      }
+
+      .st1 {
+        stroke: #ed1c24;
+      }
+
+      .st9 {
+        font-family: ArialMT, Arial;
+        font-size: 10px;
+      }
+
+      .st9, .st10 {
+        fill: #595a5c;
+      }
+
+      .st2, .st3, .st5, .st6 {
+        stroke: #010101;
+      }
+
+      .st3 {
+        fill: #010101;
+      }
+
+      .st3, .st7 {
+        stroke-width: 4px;
+      }
+
+      .st4 {
+        stroke: #b0b1b4;
+      }
+
+      .st11 {
+        font-size: 11.84px;
+      }
+
+      .st11, .st12 {
+        fill: #3a53a4;
+        font-family: Roboto-Regular, Roboto;
+      }
+
+      .st7 {
+        stroke: #006838;
+      }
+
+      .st8 {
+        stroke: #595a5c;
+      }
+
+      .st12 {
+        font-size: 11.92px;
+      }
+    </style>
+  </defs>
+  <g>
+    <polygon id="Shape_6_copy" class="st6" points="245.48 15.81 245.32 53.37 214.53 58.06 214.53 15.81 230.01 5.8 245.48 15.81"/>
+    <polygon id="Shape_6" class="st6" points="71.2 19.86 71.04 57.42 40.25 62.11 40.25 19.86 55.73 9.69 71.2 19.86"/>
+    <g>
+      <rect id="Shape_4" class="st3" x="74.55" y="307.63" width="61.71" height="3.31"/>
+      <rect id="Shape_5" class="st3" x="125.69" y="301.26" width="4.09" height="6.02"/>
+      <rect id="Shape_5_copy" class="st3" x="80" y="301.26" width="4.09" height="6.02"/>
+    </g>
+    <path id="Shape_1" class="st7" d="M3.46,75.56c.22-2.86,7.74-5.55,11.97-7.22,16.79-6.63,38.47-8.96,59.94-10.51,44.62-3.22,89.24,3.38,133.92.79,30.49-1.77,65.8-12.23,86.61-22.57"/>
+    <rect id="Shape_7" class="st2" x="44.67" y="28.21" width="7.37" height="6.88"/>
+    <rect id="Shape_7_copy_4" class="st2" x="217.97" y="22.92" width="5.4" height="6.42"/>
+    <rect id="Shape_7_copy_7" class="st2" x="217.97" y="38.15" width="5.4" height="6.42"/>
+    <rect id="Shape_7_copy_8" class="st2" x="227.31" y="38.15" width="5.4" height="6.42"/>
+    <rect id="Shape_7_copy_9" class="st2" x="236.64" y="38.15" width="5.4" height="6.42"/>
+    <rect id="Shape_7_copy_5" class="st2" x="227.31" y="22.92" width="5.4" height="6.42"/>
+    <rect id="Shape_7_copy_6" class="st2" x="236.64" y="22.92" width="5.4" height="6.42"/>
+    <polygon id="Shape_7_copy_10" class="st5" points="241.6 4.63 241.6 13.3 238.16 11.05 238.16 4.63 241.6 4.63"/>
+    <rect id="Shape_7_copy_2" class="st2" x="44.67" y="40.49" width="7.37" height="6.88"/>
+    <rect id="Shape_7_copy_3" class="st2" x="58.43" y="40.49" width="7.37" height="6.88"/>
+    <rect id="Shape_7_copy" class="st2" x="58.43" y="28.21" width="7.37" height="6.88"/>
+    <path class="st4" d="M172.71,194.08c0-26.67-30.57-48.29-68.27-48.29s-68.27,21.62-68.27,48.29h-.43v117.72h137.41v-117.72h-.43Z"/>
+    <path id="Shape_8" class="st0" d="M104.69,301.23V57.54v243.7ZM104.69,57.41l150.35-6.55-150.35,6.55Z"/>
+    <path id="Shape_9" class="st0" d="M255.04,50.86l-150.35,250.19L255.04,50.86Z"/>
+    <text class="st12" transform="translate(135.26 37.73)"><tspan x="0" y="0">Horisontal</tspan><tspan x="6.47" y="14.31">avstand</tspan></text>
+    <text class="st11" transform="translate(187.46 157.59) rotate(-59.2) skewX(-.49)"><tspan x="0" y="0">Skråavstand</tspan></text>
+    <text class="st12" transform="translate(101.57 232.86) rotate(-90)"><tspan x="0" y="0">Vertikalavstand</tspan></text>
+  </g>
+  <circle class="st1" cx="254.34" cy="50.47" r="5.38"/>
+  <text class="st9" transform="translate(264.97 17.54)"><tspan x="0" y="0">Angitt punkt</tspan></text>
+  <g>
+    <line class="st8" x1="268.2" y1="18.91" x2="261.02" y2="35.46"/>
+    <polygon class="st10" points="257.02 32.13 258.16 42.04 266.17 36.1 257.02 32.13"/>
+  </g>
+</svg>
